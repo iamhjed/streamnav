@@ -1,0 +1,23 @@
+#EXTM3U
+#EXTINF:-1 tvg-logo="https://iwatchtvradioworldwide.uk/uploads/favicon_1786629699_ed3d92a8.jpg" group-title="iWatchTV",BigScreenTV
+https://bigscreentv.itunerworldwide.workers.dev/master.live.m3u8
+#EXTINF:-1 tvg-logo="https://iwatchtvradioworldwide.uk/uploads/favicon_1786629699_ed3d92a8.jpg" group-title="iWatchTV",Star Television
+https://startelevisionph.itunerworldwide.workers.dev/master.live.m3u8
+#EXTINF:-1 tvg-logo="https://iwatchtvradioworldwide.uk/uploads/favicon_1786629699_ed3d92a8.jpg" group-title="iWatchTV",Sine Plus
+https://sineplusph.itunerworldwide.workers.dev/master.live.m3u8
+#EXTINF:-1 tvg-logo="https://iwatchtvradioworldwide.uk/uploads/favicon_1786629699_ed3d92a8.jpg" group-title="iWatchTV",Hype TV
+https://hypetvphbydtmmbs.itunerworldwide.workers.dev/master.live.m3u8
+#EXTINF:-1 tvg-logo="https://iwatchtvradioworldwide.uk/uploads/favicon_1786629699_ed3d92a8.jpg" group-title="iWatchTV",Star TV Philippines
+https://startvphilippines.itunerworldwide.workers.dev/master.live.m3u8
+#EXTINF:-1 tvg-logo="https://iwatchtvradioworldwide.uk/uploads/favicon_1786629699_ed3d92a8.jpg" group-title="iWatchTV",Dream TV Philippines
+https://iwatchtvworldwide64567.starradionline.workers.dev/master.live.m3u8
+#EXTINF:-1 tvg-logo="https://iwatchtvradioworldwide.uk/uploads/favicon_1786629699_ed3d92a8.jpg" group-title="iWatchTV",Asia Flix TV
+https://asiaflixtvph.itunerworldwide.workers.dev/master.live.m3u8
+#EXTINF:-1 tvg-logo="https://iwatchtvradioworldwide.uk/uploads/favicon_1786629699_ed3d92a8.jpg" group-title="iWatchTV",Colors TV
+https://colorstvph.itunerworldwide.workers.dev/master.live.m3u8
+#EXTINF:-1 tvg-logo="https://iwatchtvradioworldwide.uk/uploads/favicon_1786629699_ed3d92a8.jpg" group-title="iWatchTV",3rs MOVIE BOX
+https://3rsmoviebox.tonia3305.workers.dev/moon.m3u8
+#EXTINF:-1 tvg-logo="https://iwatchtvradioworldwide.uk/uploads/favicon_1786629699_ed3d92a8.jpg" group-title="iWatchTV",3rs SINE AKSYON
+https://3rssineaksyon.peanutfrenztv.workers.dev/donut.m3u8
+
+
